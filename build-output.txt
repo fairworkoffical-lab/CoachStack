@@ -1,0 +1,63 @@
+﻿
+> coachstack@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+node.exe : ΓÜá The "middleware" file 
+convention is deprecated. Please use 
+"proxy" instead. Learn more: https://
+nextjs.org/docs/messages/middleware-t
+o-proxy
+At line:1 char:1
++ & "D:\Software/node.exe" "D:\Softwa
+re/node_modules/npm/bin/npm-cli.js 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpe 
+   cified: (ΓÜá The "middle...lewar  
+  e-to-proxy:String) [], RemoteExc   
+ eption
+    + FullyQualifiedErrorId : Native 
+   CommandError
+ 
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 3.8s
+  Running TypeScript ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/21) ...
+  Generating static pages using 15 workers (5/21) 
+  Generating static pages using 15 workers (10/21) 
+  Generating static pages using 15 workers (15/21) 
+Γ£ô Generating static pages using 15 workers (21/21) in 641.5ms
+  Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ Γùï /announcements
+Γö£ ╞Æ /api/auth/signup
+Γö£ Γùï /attendance
+Γö£ ╞Æ /auth/callback
+Γö£ Γùï /auth/forgot-password
+Γö£ Γùï /auth/login
+Γö£ Γùï /auth/reset-password
+Γö£ Γùï /auth/signup
+Γö£ Γùï /auth/verify-email
+Γö£ Γùï /batches
+Γö£ Γùï /fees
+Γö£ Γùï /materials
+Γö£ Γùï /pricing
+Γö£ Γùï /reports
+Γö£ Γùï /settings
+Γö£ Γùï /students
+Γöö Γùï /tests
+
+
+╞Æ Proxy (Middleware)
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

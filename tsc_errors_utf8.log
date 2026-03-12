@@ -1,0 +1,6 @@
+﻿src/app/(dashboard)/batches/page.tsx(19,8): error TS2307: Cannot find module '@/components/ui/alert-dialog' or its corresponding type declarations.
+src/app/(dashboard)/batches/page.tsx(150,34): error TS2345: Argument of type '"batches.write"' is not assignable to parameter of type 'Feature'.
+src/app/(dashboard)/batches/page.tsx(170,42): error TS2345: Argument of type '"batches.write"' is not assignable to parameter of type 'Feature'.
+src/app/(dashboard)/batches/page.tsx(213,58): error TS7006: Parameter 'open' implicitly has an 'any' type.
+src/app/(dashboard)/fees/page.tsx(17,8): error TS2307: Cannot find module '@/components/ui/alert-dialog' or its corresponding type declarations.
+src/app/(dashboard)/settings/page.tsx(69,13): error TS2741: Property 'avatar_url' is missing in type '{ id: string; institute_id: string; email: string; full_name: string; role: Role; is_active: true; created_at: string; }' but required in type 'Profile'.
